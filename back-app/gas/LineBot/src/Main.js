@@ -18,7 +18,6 @@ function Main() {
 
         var content = `今日は${operate_Train}${operate_Destination}の検測予定日です。`;
         LineApiDriver.BroadcastMessage(content);
-        break;
     }
 }
 
